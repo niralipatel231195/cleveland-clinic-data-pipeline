@@ -1,8 +1,10 @@
 # Cleveland Clinic Healthcare Data Engineering Project
 
-## Project Overview
+## Project Context
 
-This project focuses on building an end-to-end healthcare data engineering pipeline using PySpark, PostgreSQL, and AWS cloud services. The project was divided into two main tasks:
+### Internship Project
+
+This project was completed as part of my Data Engineering internship, where I worked on building an end-to-end healthcare data pipeline and automated reporting workflow using PySpark, PostgreSQL, and AWS services. The project was divided into two main tasks:
 
 ### Task 1: ETL Pipeline Development
 
